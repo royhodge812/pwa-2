@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CrimeRadar</string>
+    <string name="app_version">26.20.0</string>
+    <string name="feedback_email">feedback@crimeradar.us</string>
+    <string name="terms_url">https://uscrimeradar.com/terms</string>
+    <string name="privacy_url">https://uscrimeradar.com/privacy</string>
+</resources>

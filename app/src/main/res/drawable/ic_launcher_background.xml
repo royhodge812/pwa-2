@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid dark backdrop -->
+    <path
+        android:fillColor="#0A0E17"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Soft diagonal glowing gradient to add high-fidelity depth -->
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108"
+                android:type="linear">
+                <item android:color="#2200F0FF" android:offset="0.0" />  <!-- Soft Teal Glow -->
+                <item android:color="#00000000" android:offset="0.6" />
+                <item android:color="#33FF6600" android:offset="1.0" />  <!-- Soft Orange Glow -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Concentric radar circles for visual GIS aesthetics -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54 54 M 54 14 A 40 40 0 1 1 53.99 14 Z"
+        android:strokeWidth="0.7"
+        android:strokeColor="#1E293B" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54 54 M 54 29 A 25 25 0 1 1 53.99 29 Z"
+        android:strokeWidth="0.7"
+        android:strokeColor="#1E293B" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M 54 54 M 54 44 A 10 10 0 1 1 53.99 44 Z"
+        android:strokeWidth="0.7"
+        android:strokeColor="#1E293B" />
+
+    <!-- Thin HUD grid crosshairs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,4 L54,104"
+        android:strokeWidth="0.5"
+        android:strokeColor="#1E293B" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4,54 L104,54"
+        android:strokeWidth="0.5"
+        android:strokeColor="#1E293B" />
+</vector>

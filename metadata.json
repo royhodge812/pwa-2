@@ -1,0 +1,6 @@
+{
+  "name": "CrimeRadar",
+  "description": "CrimeRadar monitors live first-responder radio and uses AI / XRBlocks to summarize, map, and visualize incidents in 3D AR space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
